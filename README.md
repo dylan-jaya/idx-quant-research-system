@@ -1,6 +1,6 @@
 # IDX Quant Research System
 
-Research-grade quantitative research and **paper-trading** system for the
+Quantitative research and **paper-trading** system for the
 Indonesia Stock Exchange (IDX), with a mobile dashboard designed for iPhone.
 
 **This is a research tool. It does not promise profits and is not investment
