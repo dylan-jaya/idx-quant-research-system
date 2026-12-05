@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-04T19:27:57+00:00",
-  "as_of_close": "2026-12-03",
+  "generated_at_utc": "2026-12-05T18:58:39+00:00",
+  "as_of_close": "2026-12-04",
   "execute_at": "next market open",
   "strategy": "switch__xmom_252_21_top8_regime200__revoff_60_top5_rb21",
   "regime": "risk-off (JCI below regime SMA)",
@@ -10,100 +10,52 @@
       "ticker": "BBCA.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +11.0%, rank 11 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +14.3%, rank 12 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0335,
-        "last_close_idr": 5950.0,
+        "atr_pct_of_price": 0.0321,
+        "last_close_idr": 6100.0,
         "lot_size": 100,
-        "rel_60d": 0.11,
-        "laggard_rank": 11
+        "rel_60d": 0.1429,
+        "laggard_rank": 12
       }
     },
     {
       "ticker": "BBRI.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +10.3%, rank 9 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +12.1%, rank 10 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0289,
-        "last_close_idr": 3070.0,
+        "atr_pct_of_price": 0.0277,
+        "last_close_idr": 3100.0,
         "lot_size": 100,
-        "rel_60d": 0.1032,
-        "laggard_rank": 9
+        "rel_60d": 0.1209,
+        "laggard_rank": 10
       }
     },
     {
       "ticker": "BMRI.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +10.8%, rank 10 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +10.4%, rank 9 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0247,
+        "atr_pct_of_price": 0.0236,
         "last_close_idr": 4000.0,
         "lot_size": 100,
-        "rel_60d": 0.108,
-        "laggard_rank": 10
+        "rel_60d": 0.1045,
+        "laggard_rank": 9
       }
     },
     {
       "ticker": "BBNI.JK",
-      "action": "NO_POSITION",
-      "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +13.1%, rank 12 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
-      "expected_holding_days": 30.0,
-      "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
-      "risk": {
-        "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0261,
-        "last_close_idr": 3620.0,
-        "lot_size": 100,
-        "rel_60d": 0.1311,
-        "laggard_rank": 12
-      }
-    },
-    {
-      "ticker": "TLKM.JK",
-      "action": "HOLD_LONG",
-      "confidence": "medium",
-      "reasoning": "[reversal leg] 60-day return vs JCI is -3.1%, rank 4 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
-      "expected_holding_days": 30.0,
-      "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
-      "risk": {
-        "suggested_weight": 0.2,
-        "atr_pct_of_price": 0.0399,
-        "last_close_idr": 2080.0,
-        "lot_size": 100,
-        "rel_60d": -0.0306,
-        "laggard_rank": 4
-      }
-    },
-    {
-      "ticker": "ASII.JK",
-      "action": "NO_POSITION",
-      "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +34.7%, rank 21 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
-      "expected_holding_days": 30.0,
-      "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
-      "risk": {
-        "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0361,
-        "last_close_idr": 5575.0,
-        "lot_size": 100,
-        "rel_60d": 0.3471,
-        "laggard_rank": 21
-      }
-    },
-    {
-      "ticker": "UNTR.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
       "reasoning": "[reversal leg] 60-day return vs JCI is +14.4%, rank 13 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
@@ -111,26 +63,74 @@
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0273,
-        "last_close_idr": 25000.0,
+        "atr_pct_of_price": 0.0254,
+        "last_close_idr": 3640.0,
         "lot_size": 100,
-        "rel_60d": 0.144,
+        "rel_60d": 0.1435,
         "laggard_rank": 13
+      }
+    },
+    {
+      "ticker": "TLKM.JK",
+      "action": "HOLD_LONG",
+      "confidence": "medium",
+      "reasoning": "[reversal leg] 60-day return vs JCI is -1.2%, rank 4 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "expected_holding_days": 30.0,
+      "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
+      "risk": {
+        "suggested_weight": 0.2,
+        "atr_pct_of_price": 0.0377,
+        "last_close_idr": 2120.0,
+        "lot_size": 100,
+        "rel_60d": -0.0118,
+        "laggard_rank": 4
+      }
+    },
+    {
+      "ticker": "ASII.JK",
+      "action": "NO_POSITION",
+      "confidence": "n/a",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +35.8%, rank 21 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "expected_holding_days": 30.0,
+      "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
+      "risk": {
+        "suggested_weight": 0.0,
+        "atr_pct_of_price": 0.0344,
+        "last_close_idr": 5700.0,
+        "lot_size": 100,
+        "rel_60d": 0.3579,
+        "laggard_rank": 21
+      }
+    },
+    {
+      "ticker": "UNTR.JK",
+      "action": "NO_POSITION",
+      "confidence": "n/a",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +12.5%, rank 11 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "expected_holding_days": 30.0,
+      "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
+      "risk": {
+        "suggested_weight": 0.0,
+        "atr_pct_of_price": 0.0283,
+        "last_close_idr": 24575.0,
+        "lot_size": 100,
+        "rel_60d": 0.1247,
+        "laggard_rank": 11
       }
     },
     {
       "ticker": "INDF.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +18.5%, rank 16 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +19.0%, rank 16 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0277,
-        "last_close_idr": 7375.0,
+        "atr_pct_of_price": 0.0265,
+        "last_close_idr": 7425.0,
         "lot_size": 100,
-        "rel_60d": 0.1853,
+        "rel_60d": 0.19,
         "laggard_rank": 16
       }
     },
@@ -138,63 +138,63 @@
       "ticker": "ICBP.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +18.5%, rank 17 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +18.7%, rank 15 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0272,
+        "atr_pct_of_price": 0.026,
         "last_close_idr": 7225.0,
         "lot_size": 100,
-        "rel_60d": 0.1855,
-        "laggard_rank": 17
+        "rel_60d": 0.1869,
+        "laggard_rank": 15
       }
     },
     {
       "ticker": "KLBF.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +23.1%, rank 20 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +22.7%, rank 19 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0303,
-        "last_close_idr": 795.0,
+        "atr_pct_of_price": 0.0316,
+        "last_close_idr": 775.0,
         "lot_size": 100,
-        "rel_60d": 0.2315,
-        "laggard_rank": 20
+        "rel_60d": 0.2273,
+        "laggard_rank": 19
       }
     },
     {
       "ticker": "UNVR.JK",
-      "action": "EXIT",
+      "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +17.5%, rank 15 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +19.4%, rank 18 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0307,
-        "last_close_idr": 1650.0,
+        "atr_pct_of_price": 0.0296,
+        "last_close_idr": 1665.0,
         "lot_size": 100,
-        "rel_60d": 0.1755,
-        "laggard_rank": 15
+        "rel_60d": 0.1943,
+        "laggard_rank": 18
       }
     },
     {
       "ticker": "SMGR.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +6.6%, rank 8 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +8.1%, rank 8 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.04,
-        "last_close_idr": 1535.0,
+        "atr_pct_of_price": 0.0385,
+        "last_close_idr": 1540.0,
         "lot_size": 100,
-        "rel_60d": 0.0658,
+        "rel_60d": 0.0814,
         "laggard_rank": 8
       }
     },
@@ -202,31 +202,31 @@
       "ticker": "PGAS.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +22.8%, rank 19 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +22.9%, rank 20 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0312,
-        "last_close_idr": 1590.0,
+        "atr_pct_of_price": 0.0298,
+        "last_close_idr": 1605.0,
         "lot_size": 100,
-        "rel_60d": 0.228,
-        "laggard_rank": 19
+        "rel_60d": 0.2288,
+        "laggard_rank": 20
       }
     },
     {
       "ticker": "ANTM.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +3.5%, rank 6 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +2.0%, rank 6 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0359,
-        "last_close_idr": 2800.0,
+        "atr_pct_of_price": 0.0365,
+        "last_close_idr": 2770.0,
         "lot_size": 100,
-        "rel_60d": 0.0348,
+        "rel_60d": 0.0199,
         "laggard_rank": 6
       }
     },
@@ -234,15 +234,15 @@
       "ticker": "INCO.JK",
       "action": "HOLD_LONG",
       "confidence": "medium",
-      "reasoning": "[reversal leg] 60-day return vs JCI is -3.9%, rank 3 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is -6.7%, rank 3 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.2,
-        "atr_pct_of_price": 0.0534,
-        "last_close_idr": 3770.0,
+        "atr_pct_of_price": 0.0539,
+        "last_close_idr": 3670.0,
         "lot_size": 100,
-        "rel_60d": -0.0393,
+        "rel_60d": -0.0673,
         "laggard_rank": 3
       }
     },
@@ -250,15 +250,15 @@
       "ticker": "ADRO.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +15.6%, rank 14 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +15.8%, rank 14 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0278,
-        "last_close_idr": 2610.0,
+        "atr_pct_of_price": 0.027,
+        "last_close_idr": 2600.0,
         "lot_size": 100,
-        "rel_60d": 0.156,
+        "rel_60d": 0.1577,
         "laggard_rank": 14
       }
     },
@@ -266,31 +266,31 @@
       "ticker": "PTBA.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +21.1%, rank 18 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +19.2%, rank 17 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
         "atr_pct_of_price": 0.0337,
-        "last_close_idr": 3200.0,
+        "last_close_idr": 3160.0,
         "lot_size": 100,
-        "rel_60d": 0.2108,
-        "laggard_rank": 18
+        "rel_60d": 0.1922,
+        "laggard_rank": 17
       }
     },
     {
       "ticker": "JSMR.JK",
       "action": "NO_POSITION",
       "confidence": "n/a",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +6.5%, rank 7 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +7.1%, rank 7 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.0,
-        "atr_pct_of_price": 0.0378,
+        "atr_pct_of_price": 0.037,
         "last_close_idr": 2650.0,
         "lot_size": 100,
-        "rel_60d": 0.0648,
+        "rel_60d": 0.0712,
         "laggard_rank": 7
       }
     },
@@ -298,15 +298,15 @@
       "ticker": "EXCL.JK",
       "action": "HOLD_LONG",
       "confidence": "medium",
-      "reasoning": "[reversal leg] 60-day return vs JCI is -14.2%, rank 1 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is -13.1%, rank 1 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.2,
-        "atr_pct_of_price": 0.0502,
-        "last_close_idr": 1835.0,
+        "atr_pct_of_price": 0.0483,
+        "last_close_idr": 1830.0,
         "lot_size": 100,
-        "rel_60d": -0.1419,
+        "rel_60d": -0.1313,
         "laggard_rank": 1
       }
     },
@@ -314,31 +314,31 @@
       "ticker": "CPIN.JK",
       "action": "HOLD_LONG",
       "confidence": "medium",
-      "reasoning": "[reversal leg] 60-day return vs JCI is -11.1%, rank 2 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is -9.6%, rank 2 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.2,
-        "atr_pct_of_price": 0.037,
-        "last_close_idr": 2330.0,
+        "atr_pct_of_price": 0.0356,
+        "last_close_idr": 2310.0,
         "lot_size": 100,
-        "rel_60d": -0.1111,
+        "rel_60d": -0.0961,
         "laggard_rank": 2
       }
     },
     {
       "ticker": "AKRA.JK",
-      "action": "ENTER_LONG",
+      "action": "HOLD_LONG",
       "confidence": "medium",
-      "reasoning": "[reversal leg] 60-day return vs JCI is +1.1%, rank 5 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
+      "reasoning": "[reversal leg] 60-day return vs JCI is +1.5%, rank 5 of 21 from the weakest end; market regime is risk-off. This strategy only holds while the regime is risk-off.",
       "expected_holding_days": 30.0,
       "invalidation": "Exit at the next 21-day rebalance if the name leaves the bottom 5 by 60-day relative return; exit immediately once JCI closes back above its 200-day SMA.",
       "risk": {
         "suggested_weight": 0.2,
-        "atr_pct_of_price": 0.0385,
-        "last_close_idr": 1265.0,
+        "atr_pct_of_price": 0.0379,
+        "last_close_idr": 1280.0,
         "lot_size": 100,
-        "rel_60d": 0.0107,
+        "rel_60d": 0.015,
         "laggard_rank": 5
       }
     }

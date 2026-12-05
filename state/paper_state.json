@@ -3,12 +3,12 @@
   "started_at": "2025-12-23",
   "strategy": "xmom_252_21_top3_regime200",
   "backfill_until": "2026-07-10",
-  "last_processed": "2026-12-03",
-  "cash": "513169.0320746079",
+  "last_processed": "2026-12-04",
+  "cash": "1093857.2745746095",
   "peak": "85938169.0320746",
   "halted": "0",
   "cooloff": "0",
-  "prev_equity": "84263669.0320746"
+  "prev_equity": "84138857.27457461"
  },
  "paper_positions": [
   {
@@ -17,13 +17,6 @@
    "entry_date": "2026-11-16",
    "entry_price": 2144.28,
    "entry_costs": 24123.150000000005
-  },
-  {
-   "ticker": "UNVR.JK",
-   "shares": 10400,
-   "entry_date": "2026-11-16",
-   "entry_price": 1538.07,
-   "entry_costs": 23993.892
   },
   {
    "ticker": "INCO.JK",
@@ -45,6 +38,13 @@
    "entry_date": "2026-11-16",
    "entry_price": 2454.9,
    "entry_costs": 23935.275
+  },
+  {
+   "ticker": "AKRA.JK",
+   "shares": 13100,
+   "entry_date": "2026-12-04",
+   "entry_price": 1277.55,
+   "entry_costs": 25103.857500000002
   }
  ],
  "trades": [
@@ -391,6 +391,21 @@
    "pnl": -2891660.9729999984,
    "return_pct": -0.14678655414111663,
    "holding_days": 11,
+   "open_flag": 0
+  },
+  {
+   "run_id": "paper-live",
+   "ticker": "UNVR.JK",
+   "side": "long",
+   "entry_date": "2026-11-16",
+   "entry_price": 1538.07,
+   "exit_date": "2026-12-04",
+   "exit_price": 1671.65,
+   "shares": 10400,
+   "costs": 67456.792,
+   "pnl": 1321775.2080000015,
+   "return_pct": 0.0825082180119784,
+   "holding_days": 18,
    "open_flag": 0
   }
  ],
@@ -2234,6 +2249,14 @@
    "cash": 513169.0320746079,
    "exposure": 0.9939099609835496,
    "drawdown": -0.01948493921688077
+  },
+  {
+   "run_id": "paper-live",
+   "date": "2026-12-04",
+   "equity": 84138857.27457461,
+   "cash": 1093857.2745746095,
+   "exposure": 0.9869993804288907,
+   "drawdown": -0.020937282906602794
   }
  ]
 }
