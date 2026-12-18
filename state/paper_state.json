@@ -3,12 +3,12 @@
   "started_at": "2025-12-23",
   "strategy": "xmom_252_21_top3_regime200",
   "backfill_until": "2026-07-10",
-  "last_processed": "2026-12-17",
+  "last_processed": "2026-12-18",
   "cash": "1093857.2745746095",
   "peak": "85938169.0320746",
   "halted": "0",
   "cooloff": "0",
-  "prev_equity": "80830357.27457461"
+  "prev_equity": "81967857.27457461"
  },
  "paper_positions": [
   {
@@ -2329,6 +2329,14 @@
    "cash": 1093857.2745746095,
    "exposure": 0.9864672468184341,
    "drawdown": -0.05943589228196855
+  },
+  {
+   "run_id": "paper-live",
+   "date": "2026-12-18",
+   "equity": 81967857.27457461,
+   "cash": 1093857.2745746095,
+   "exposure": 0.9866550461248436,
+   "drawdown": -0.046199631691223986
   }
  ]
 }
